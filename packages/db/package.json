@@ -21,7 +21,7 @@
     "@stellar-health/shared-types": "workspace:*"
   },
   "devDependencies": {
-    "tsx": "^4.20.0",
+    "tsx": "^4.23.16",
     "vitest": "^3.2.4"
   }
 }
